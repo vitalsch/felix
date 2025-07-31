@@ -1,0 +1,12 @@
+
+flask
+flask-cors
+pymongo
+pytesseract
+Pillow
+twilio
+python-dotenv
+langchain
+langchain-community
+langchain-ollama
+requests
